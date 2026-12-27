@@ -1,0 +1,1316 @@
+[
+  {
+    "name": "Apple Scab",
+    "name_ta": "ஆப்பிள் சொறி நோய்",
+    "crop_ta": "ஆப்பிள்",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "fungal_cool_wet",
+    "description": "Apple scab is a fungal disease caused by Venturia inaequalis that produces olive-green to dark brown scabby lesions on leaves, blossoms, and fruit.",
+    "description_ta": "வென்சுரியா இனேகுவாலிஸ் எனும் பூஞ்சையால் ஏற்படும் ஆப்பிள் சொறி நோய், இலைகளிலும் பழங்களிலும் ஆலிவ்-பச்சை முதல் அடர் பழுப்பு நிற புண்களை உருவாக்குகிறது.",
+    "symptoms": [
+      "Olive-green to dark brown velvety spots on leaves",
+      "Cracked, scabby lesions on fruit surface",
+      "Premature yellowing and leaf drop",
+      "Distorted young fruit"
+    ],
+    "causes": [
+      "Fungus Venturia inaequalis",
+      "Cool, wet spring weather (10–20°C)",
+      "Prolonged leaf wetness",
+      "Overwintering spores in fallen leaves"
+    ],
+    "treatment": [
+      "Apply protectant fungicides such as captan or mancozeb at early bud break",
+      "Use systemic fungicides (myclobutanil) during high-risk infection periods",
+      "Prune infected shoots to improve airflow",
+      "Remove and destroy fallen infected fruit and leaves"
+    ],
+    "organic_treatment": [
+      "Apply copper-based or wettable sulfur sprays according to label",
+      "Use potassium bicarbonate foliar sprays",
+      "Apply neem oil preventively during dry evenings"
+    ],
+    "prevention": [
+      "Rake and compost/destroy fallen leaves after harvest",
+      "Plant scab-resistant apple cultivars",
+      "Ensure wide tree spacing and open canopy pruning",
+      "Avoid overhead irrigation late in the day"
+    ],
+    "class_name": "Apple___Apple_scab",
+    "crop": "Apple",
+    "is_healthy": false
+  },
+  {
+    "name": "Apple Black Rot",
+    "name_ta": "ஆப்பிள் கருப்பு அழுகல்",
+    "crop_ta": "ஆப்பிள்",
+    "pathogen_type": "Fungal",
+    "severity": "High",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Black rot (Botryosphaeria obtusa) causes purple-bordered 'frogeye' leaf spots, woody limb cankers, and firm black concentric fruit rot.",
+    "description_ta": "பாட்ரியோஸ்பீரியா ஆப்டுசா எனும் பூஞ்சையால் ஏற்படும் கருப்பு அழுகல் நோய் இலைகளில் ஊதா ஓரப் புள்ளிகளையும் பழங்களில் கருப்பு வளைய அழுகலையும் ஏற்படுத்துகிறது.",
+    "symptoms": [
+      "Circular purple-edged 'frogeye' spots on leaves",
+      "Concentric dark rings expanding across fruit",
+      "Shriveled mummified fruit clinging to branches",
+      "Sunken bark cankers on limbs"
+    ],
+    "causes": [
+      "Fungus Botryosphaeria obtusa",
+      "Warm, humid weather (20–28°C)",
+      "Mechanical wounds or insect damage",
+      "Dead wood and mummified fruit in the orchard"
+    ],
+    "treatment": [
+      "Prune out dead wood, cankers, and diseased twigs below infected margins",
+      "Remove all mummified fruits from trees and ground",
+      "Apply captan or thiophanate-methyl fungicides during fruit development"
+    ],
+    "organic_treatment": [
+      "Strict orchard sanitation and pruning",
+      "Copper hydroxide dormant spray before bud break",
+      "Apply Trichoderma-based biocontrol pastes on pruning wounds"
+    ],
+    "prevention": [
+      "Maintain balanced fertilization and tree vigor",
+      "Prevent trunk/branch wounds during mowing",
+      "Control codling moth and boring insects",
+      "Burn or bury pruned infected wood"
+    ],
+    "class_name": "Apple___Black_rot",
+    "crop": "Apple",
+    "is_healthy": false
+  },
+  {
+    "name": "Cedar Apple Rust",
+    "name_ta": "சிடார் ஆப்பிள் துரு நோய்",
+    "crop_ta": "ஆப்பிள்",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "rust_scab",
+    "description": "Cedar apple rust is a fungal disease requiring both apple trees and eastern red cedar/juniper hosts to complete its life cycle.",
+    "description_ta": "சிடார் மற்றும் ஆப்பிள் மரங்களைச் சார்ந்து பரவும் இந்த பூஞ்சை நோய், இலைகளில் மஞ்சள்-ஆரஞ்சு நிற துருப் புள்ளிகளை உருவாக்குகிறது.",
+    "symptoms": [
+      "Bright yellow-orange spots on upper leaf surfaces",
+      "Tube-like spore projections underneath leaves",
+      "Premature defoliation in severe cases",
+      "Orange-brown lesions on fruit calyx"
+    ],
+    "causes": [
+      "Fungus Gymnosporangium juniperi-virginianae",
+      "Nearby juniper or red cedar trees",
+      "Wet, mild spring mornings",
+      "Windborne spores"
+    ],
+    "treatment": [
+      "Apply preventive fungicides (myclobutanil, propiconazole, or mancozeb) from pink bud through petal fall",
+      "Prune orange galls off nearby ornamental junipers"
+    ],
+    "organic_treatment": [
+      "Sulfur or copper sprays applied before predicted spring rains",
+      "Remove alternate juniper hosts where feasible"
+    ],
+    "prevention": [
+      "Choose rust-resistant apple varieties",
+      "Avoid planting junipers within 1–2 km of apple orchards",
+      "Monitor humidity and rainfall alerts in spring"
+    ],
+    "class_name": "Apple___Cedar_apple_rust",
+    "crop": "Apple",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Apple Plant",
+    "name_ta": "ஆரோக்கியமான ஆப்பிள் செடி",
+    "crop_ta": "ஆப்பிள்",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "No visible signs of disease were detected on the apple leaf. Maintain balanced irrigation, nutrition, and routine scouting.",
+    "description_ta": "ஆப்பிள் இலையில் எந்த நோய் அறிகுறியும் காணப்படவில்லை. சீரான நீர்ப்பாசனமும் ஊட்டச்சத்து பராமரிப்பும் தொடரவும்.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Continue regular irrigation and balanced fertilization",
+      "Keep monitoring weekly for early spots or pests"
+    ],
+    "organic_treatment": [
+      "Apply compost mulch to conserve soil moisture and microbial health"
+    ],
+    "prevention": [
+      "Routine canopy pruning for airflow",
+      "Regular soil testing",
+      "Orchard floor sanitation"
+    ],
+    "class_name": "Apple___healthy",
+    "crop": "Apple",
+    "is_healthy": true
+  },
+  {
+    "name": "No Leaf Detected",
+    "name_ta": "இலை கண்டறியப்படவில்லை",
+    "crop_ta": "இல்லை",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "The uploaded image does not appear to contain a clear plant leaf. Capture a well-lit close-up focused on a single leaf.",
+    "description_ta": "பதிவேற்றப்பட்ட படத்தில் தெளிவான தாவர இலை இல்லை. நல்ல வெளிச்சத்தில் ஒரு இலையை அருகில் படம் பிடித்து பதிவேற்றவும்.",
+    "symptoms": [],
+    "causes": [
+      "Background-only frame",
+      "Blur or low lighting",
+      "Leaf too far from camera"
+    ],
+    "treatment": [
+      "Retake the photo with a single leaf filling 60–80% of the frame in natural daylight"
+    ],
+    "organic_treatment": [],
+    "prevention": [
+      "Use a plain contrasting background",
+      "Keep camera lens steady and clean"
+    ],
+    "class_name": "Background_without_leaves",
+    "crop": "None",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Blueberry Plant",
+    "name_ta": "ஆரோக்கியமான புளுபெர்ரி செடி",
+    "crop_ta": "புளுபெர்ரி",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "Your blueberry leaf appears healthy with uniform coloration and no lesion symptoms.",
+    "description_ta": "உங்கள் புளுபெர்ரி இலை ஆரோக்கியமாகவும் நோய் அறிகுறிகள் இன்றியும் உள்ளது.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Maintain acidic soil pH (4.5–5.5) and steady drip moisture"
+    ],
+    "organic_treatment": [
+      "Top-dress with pine needle or oak leaf mulch"
+    ],
+    "prevention": [
+      "Regular pruning of old canes",
+      "Good drainage",
+      "Weekly pest inspection"
+    ],
+    "class_name": "Blueberry___healthy",
+    "crop": "Blueberry",
+    "is_healthy": true
+  },
+  {
+    "name": "Cherry Powdery Mildew",
+    "name_ta": "செர்ரி சாம்பல் பூஞ்சை நோய்",
+    "crop_ta": "செர்ரி",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "powdery_mildew",
+    "description": "Powdery mildew causes a white, flour-like fungal coating across cherry leaves and young shoots, stunting growth and reducing fruit quality.",
+    "description_ta": "செர்ரி இலைகள் மற்றும் இளந்தளிர்களில் வெள்ளை சாம்பல் போன்ற பூஞ்சை படலம் தோன்றி வளர்ச்சியைப் பாதிக்கிறது.",
+    "symptoms": [
+      "White powdery coating on leaves and shoots",
+      "Upward leaf curling and distortion",
+      "Stunted shoot tips",
+      "Surface russeting on fruit"
+    ],
+    "causes": [
+      "Fungus Podosphaera clandestina",
+      "Warm days with high humidity",
+      "Shaded, dense canopy",
+      "Excess nitrogen fertilization"
+    ],
+    "treatment": [
+      "Apply sulfur-based or systemic fungicides (myclobutanil, trifloxystrobin) at first symptom",
+      "Prune heavily shaded interior shoots"
+    ],
+    "organic_treatment": [
+      "Potassium bicarbonate or horticultural oil sprays",
+      "Dilute neem oil spray during cool evening hours"
+    ],
+    "prevention": [
+      "Avoid excessive nitrogen fertilizer",
+      "Use drip irrigation instead of overhead sprinklers",
+      "Ensure good row spacing and sunlight penetration"
+    ],
+    "class_name": "Cherry___Powdery_mildew",
+    "crop": "Cherry",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Cherry Plant",
+    "name_ta": "ஆரோக்கியமான செர்ரி செடி",
+    "crop_ta": "செர்ரி",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "The cherry foliage looks healthy with no visible fungal or bacterial symptoms.",
+    "description_ta": "செர்ரி இலை ஆரோக்கியமாக உள்ளது; நோய் அறிகுறிகள் எதுவும் இல்லை.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Maintain standard irrigation and nutrition"
+    ],
+    "organic_treatment": [
+      "Compost top-dressing in early spring"
+    ],
+    "prevention": [
+      "Annual pruning for airflow",
+      "Scout regularly after warm rains"
+    ],
+    "class_name": "Cherry___healthy",
+    "crop": "Cherry",
+    "is_healthy": true
+  },
+  {
+    "name": "Corn Gray Leaf Spot",
+    "name_ta": "மக்காச்சோளம் சாம்பல் இலைப்புள்ளி",
+    "crop_ta": "மக்காச்சோளம்",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Gray leaf spot causes long, rectangular tan-to-gray lesions strictly bordered by corn leaf veins, reducing photosynthetic area and grain fill.",
+    "description_ta": "மக்காச்சோள இலை நரம்புகளுக்கு இணையாக செவ்வக வடிவிலான சாம்பல்-பழுப்பு புண்கள் ஏற்பட்டு மகசூலைக் குறைக்கின்றன.",
+    "symptoms": [
+      "Rectangular gray-brown lesions parallel to veins",
+      "Yellow halo around young spots",
+      "Lower-to-upper canopy blight progression",
+      "Weakened stalks"
+    ],
+    "causes": [
+      "Fungus Cercospora zeae-maydis",
+      "Warm, humid weather (>22°C, >90% RH)",
+      "Continuous maize cropping",
+      "Infected crop residue on soil surface"
+    ],
+    "treatment": [
+      "Apply strobilurin or triazole fungicides (azoxystrobin, propiconazole) at tasseling if thresholds are exceeded",
+      "Improve field drainage"
+    ],
+    "organic_treatment": [
+      "Remove severely affected lower leaves in small plots",
+      "Apply Trichoderma viride soil amendments to accelerate residue breakdown"
+    ],
+    "prevention": [
+      "Rotate maize with legumes or non-host crops",
+      "Incorporate/manage crop residue after harvest",
+      "Select resistant hybrids"
+    ],
+    "class_name": "Corn___Cercospora_leaf_spot Gray_leaf_spot",
+    "crop": "Corn",
+    "is_healthy": false
+  },
+  {
+    "name": "Corn Common Rust",
+    "name_ta": "மக்காச்சோளம் பொது துரு நோய்",
+    "crop_ta": "மக்காச்சோளம்",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "rust_scab",
+    "description": "Common rust forms brick-red to cinnamon-brown raised pustules on both upper and lower leaf surfaces of maize.",
+    "description_ta": "மக்காச்சோள இலைகளின் இருபுறமும் செம்பழுப்பு நிற கொப்புளங்கள் தோன்றி ஒளிச்சேர்க்கையைக் குறைக்கின்றன.",
+    "symptoms": [
+      "Elongated reddish-brown pustules on both leaf sides",
+      "Powdery rust spores rubbing off on touch",
+      "Chlorotic halos around pustules",
+      "Premature leaf drying"
+    ],
+    "causes": [
+      "Fungus Puccinia sorghi",
+      "Cool to moderate temperatures (16–23°C)",
+      "High humidity and morning dew",
+      "Wind-carried spores"
+    ],
+    "treatment": [
+      "Apply foliar fungicide (azoxystrobin or mancozeb) only if infection reaches high levels before silking",
+      "Monitor progression across upper leaves"
+    ],
+    "organic_treatment": [
+      "Copper or sulfur dust in severe seed/sweet corn plots",
+      "Maintain balanced potassium nutrition to strengthen leaf tissue"
+    ],
+    "prevention": [
+      "Grow rust-resistant maize hybrids",
+      "Avoid overly late planting dates",
+      "Routine field scouting during cool humid weeks"
+    ],
+    "class_name": "Corn___Common_rust",
+    "crop": "Corn",
+    "is_healthy": false
+  },
+  {
+    "name": "Corn Northern Leaf Blight",
+    "name_ta": "மக்காச்சோளம் வடக்கு இலைக்கருகல்",
+    "crop_ta": "மக்காச்சோளம்",
+    "pathogen_type": "Fungal",
+    "severity": "High",
+    "weather_risk_group": "fungal_cool_wet",
+    "description": "Northern corn leaf blight produces large, cigar-shaped gray-green to tan lesions that rapidly blight foliage during moderate wet weather.",
+    "description_ta": "இலைகளில் நீண்ட சுருட்டு வடிவ சாம்பல்-பச்சை புண்கள் ஏற்பட்டு வேகமாக இலைக்கருகலை உண்டாக்குகின்றன.",
+    "symptoms": [
+      "Large cigar-shaped (2–15 cm) gray-green lesions",
+      "Dark spore growth in humid conditions",
+      "Premature drying of entire leaves",
+      "Reduced ear weight and stalk rot risk"
+    ],
+    "causes": [
+      "Fungus Exserohilum turcicum",
+      "Moderate temperatures (18–27°C) with heavy dew",
+      "Infected residue from previous corn season"
+    ],
+    "treatment": [
+      "Apply foliar fungicides (azoxystrobin, pyraclostrobin, or mancozeb) near tasseling if upper leaves are affected",
+      "Manage field weed hosts"
+    ],
+    "organic_treatment": [
+      "Bury or compost crop residue post-harvest",
+      "Apply Bacillus subtilis biocontrol spray early in outbreak"
+    ],
+    "prevention": [
+      "Plant hybrids with Ht resistance genes",
+      "Practice 1–2 year crop rotation",
+      "Reduce dense crowding for faster dew drying"
+    ],
+    "class_name": "Corn___Northern_Leaf_Blight",
+    "crop": "Corn",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Corn Plant",
+    "name_ta": "ஆரோக்கியமான மக்காச்சோளச் செடி",
+    "crop_ta": "மக்காச்சோளம்",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "The corn leaf shows healthy green chlorophyll levels with no blight, rust, or leaf-spot lesions.",
+    "description_ta": "மக்காச்சோள இலை நல்ல பச்சை நிறத்துடன் நோய் அறிகுறிகள் இன்றி ஆரோக்கியமாக உள்ளது.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Continue balanced NPK feeding and timely irrigation at silking"
+    ],
+    "organic_treatment": [
+      "Use green manure or compost between crop cycles"
+    ],
+    "prevention": [
+      "Crop rotation",
+      "Field sanitation",
+      "Regular weather-based scouting"
+    ],
+    "class_name": "Corn___healthy",
+    "crop": "Corn",
+    "is_healthy": true
+  },
+  {
+    "name": "Grape Black Rot",
+    "name_ta": "திராட்சை கருப்பு அழுகல்",
+    "crop_ta": "திராட்சை",
+    "pathogen_type": "Fungal",
+    "severity": "High",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Black rot devastates warm-climate vineyards, causing tan circular leaf spots with dark borders and turning grapes into hard black mummies.",
+    "description_ta": "திராட்சை இலைகளில் கருப்பு ஓரப் புள்ளிகளையும் பழங்களை கடினமான கருப்பு மம்மிகளாகவும் மாற்றும் பூஞ்சை நோய்.",
+    "symptoms": [
+      "Circular reddish-tan leaf spots with black margins",
+      "Tiny black pimple-like fruiting bodies (pycnidia)",
+      "Berries turn brown, shrivel, and become hard black mummies"
+    ],
+    "causes": [
+      "Fungus Guignardia bidwellii",
+      "Warm humid weather (20–30°C)",
+      "Rainfall during early shoot growth and bloom",
+      "Mummified berries remaining on vines"
+    ],
+    "treatment": [
+      "Apply myclobutanil, mancozeb, or captan during pre-bloom through 4 weeks post-bloom",
+      "Remove infected clusters immediately"
+    ],
+    "organic_treatment": [
+      "Copper hydroxide sprays timed before rain events",
+      "Strict canopy thinning and mummy removal"
+    ],
+    "prevention": [
+      "Prune vines for rapid drying",
+      "Remove all mummies during winter dormancy",
+      "Control weeds under the trellis"
+    ],
+    "class_name": "Grape___Black_rot",
+    "crop": "Grape",
+    "is_healthy": false
+  },
+  {
+    "name": "Grape Esca (Black Measles)",
+    "name_ta": "திராட்சை எஸ்கா (கருப்பு தட்டம்மை)",
+    "crop_ta": "திராட்சை",
+    "pathogen_type": "Fungal",
+    "severity": "High",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Esca is a complex fungal trunk disease causing 'tiger-stripe' discoloration on leaves and dark spotting on berries.",
+    "description_ta": "தண்டுகளைத் தாக்கும் பூஞ்சை நோயால் இலைகளில் 'புலி வரி' போன்ற மஞ்சள்-பழுப்பு கோடுகளும் பழங்களில் கருப்புப் புள்ளிகளும் ஏற்படும்.",
+    "symptoms": [
+      "Tiger-stripe yellow/red interveinal chlorosis on leaves",
+      "Dark purple or black speckles on ripening berries",
+      "Sudden vine collapse in hot weather (apoplexy)"
+    ],
+    "causes": [
+      "Complex of wood-inhabiting fungi",
+      "Large unsealed pruning wounds",
+      "Water stress during hot summers"
+    ],
+    "treatment": [
+      "Prune out dead wood in dry weather",
+      "Paint large pruning cuts immediately with protective sealant",
+      "Avoid chemical cure assumptions — focus on trunk protection"
+    ],
+    "organic_treatment": [
+      "Apply Trichoderma-based wound protectants right after pruning",
+      "Improve soil water-holding capacity with compost"
+    ],
+    "prevention": [
+      "Minimize large pruning wounds",
+      "Disinfect pruning shears between vines",
+      "Remove severely dead trunks from vineyard"
+    ],
+    "class_name": "Grape___Esca_(Black_Measles)",
+    "crop": "Grape",
+    "is_healthy": false
+  },
+  {
+    "name": "Grape Leaf Blight (Isariopsis Spot)",
+    "name_ta": "திராட்சை இலைக்கருகல் நோய்",
+    "crop_ta": "திராட்சை",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Isariopsis leaf spot creates irregular dark brown necrotic lesions on older grape leaves, leading to premature defoliation.",
+    "description_ta": "திராட்சை இலைகளில் ஒழுங்கற்ற அடர் பழுப்பு புண்களை உருவாக்கி முன்கூட்டியே இலை உதிர்தலுக்குக் காரணமாகும் நோய்.",
+    "symptoms": [
+      "Irregular dark reddish-brown spots on leaves",
+      "Spots merge into large dry patches",
+      "Premature leaf shedding reducing sugar accumulation"
+    ],
+    "causes": [
+      "Fungus Pseudocercospora vitis",
+      "Warm, humid late-season weather",
+      "Poor airflow inside canopy"
+    ],
+    "treatment": [
+      "Apply copper oxychloride, mancozeb, or chlorothalonil at labeled intervals",
+      "Clear fallen infected leaves"
+    ],
+    "organic_treatment": [
+      "Bordeaux mixture (1%) or copper soap sprays",
+      "Neem oil preventive spray"
+    ],
+    "prevention": [
+      "Good canopy management and leaf pulling around clusters",
+      "Avoid overhead watering",
+      "Balanced potassium nutrition"
+    ],
+    "class_name": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "crop": "Grape",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Grape Plant",
+    "name_ta": "ஆரோக்கியமான திராட்சை கொடி",
+    "crop_ta": "திராட்சை",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "No disease lesions detected on the grape leaf. Continue regular vineyard scouting and canopy management.",
+    "description_ta": "திராட்சை இலையில் நோய் அறிகுறிகள் எதுவும் இல்லை. வழக்கமான தோட்டப் பராமரிப்பைத் தொடரவும்.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Continue balanced irrigation and micronutrient management"
+    ],
+    "organic_treatment": [
+      "Maintain cover crop between rows to boost soil biodiversity"
+    ],
+    "prevention": [
+      "Seasonal pruning",
+      "Sanitation",
+      "Weather alert monitoring"
+    ],
+    "class_name": "Grape___healthy",
+    "crop": "Grape",
+    "is_healthy": true
+  },
+  {
+    "name": "Citrus Greening (Huanglongbing)",
+    "name_ta": "ஆரஞ்சு சிட்ரஸ் பசுமை நோய் (HLB)",
+    "crop_ta": "ஆரஞ்சு / எலுமிச்சை",
+    "pathogen_type": "Bacterial",
+    "severity": "Critical",
+    "weather_risk_group": "bacterial_warm_wet",
+    "description": "Huanglongbing (HLB) is a devastating bacterial disease spread by the Asian citrus psyllid, causing asymmetric blotchy mottling and bitter, lopsided fruit.",
+    "description_ta": "ஆசிய சிட்ரஸ் சில்லிட் பூச்சியால் பரவும் கடுமையான பாக்டீரியா நோய். இலைகளில் சமச்சீரற்ற மஞ்சள் திட்டுகளும் கசப்பான பழங்களும் ஏற்படும்.",
+    "symptoms": [
+      "Asymmetric blotchy yellow mottling across leaf veins",
+      "Yellow shoots standing out against green canopy",
+      "Small, lopsided, greenish, bitter fruit",
+      "Progressive twig dieback"
+    ],
+    "causes": [
+      "Bacterium Candidatus Liberibacter asiaticus",
+      "Transmitted by Asian citrus psyllid (Diaphorina citri)",
+      "Infected grafting material"
+    ],
+    "treatment": [
+      "There is no known chemical cure for infected trees",
+      "Immediately report suspected cases to local agricultural extension office",
+      "Control psyllid vectors aggressively and remove heavily infected trees to protect the grove"
+    ],
+    "organic_treatment": [
+      "Strict vector management with neem oil / insecticidal soap and yellow sticky traps",
+      "Balanced micronutrient foliar support to prolong productivity where mandated"
+    ],
+    "prevention": [
+      "Plant only certified disease-free nursery saplings",
+      "Scout regularly for psyllids on new flush growth",
+      "Maintain quarantine and clean tools"
+    ],
+    "class_name": "Orange___Haunglongbing_(Citrus_greening)",
+    "crop": "Orange",
+    "is_healthy": false
+  },
+  {
+    "name": "Peach Bacterial Spot",
+    "name_ta": "பீச் பாக்டீரியா புள்ளி நோய்",
+    "crop_ta": "பீச்",
+    "pathogen_type": "Bacterial",
+    "severity": "High",
+    "weather_risk_group": "bacterial_warm_wet",
+    "description": "Bacterial spot (Xanthomonas arboricola) creates angular water-soaked leaf spots that drop out to leave a 'shot-hole' appearance, plus cracked fruit lesions.",
+    "description_ta": "பாக்டீரியாவால் ஏற்படும் இந்த நோய் இலைகளில் துளை போன்ற புள்ளிகளையும் பழங்களில் வெடிப்புப் புண்களையும் உண்டாக்குகிறது.",
+    "symptoms": [
+      "Angular water-soaked spots turning purple-brown",
+      "Centers fall out creating shot-hole leaves",
+      "Pitted, cracked spots on fruit",
+      "Twig cankers"
+    ],
+    "causes": [
+      "Bacterium Xanthomonas arboricola pv. pruni",
+      "Warm, windy rainstorms",
+      "Sandy, stressed soils"
+    ],
+    "treatment": [
+      "Apply copper sprays during dormancy and oxytetracycline where registered during growing season",
+      "Avoid working in wet orchards"
+    ],
+    "organic_treatment": [
+      "Fixed copper sprays strictly per label to avoid phytotoxicity",
+      "Improve tree vigor with organic compost and steady moisture"
+    ],
+    "prevention": [
+      "Choose resistant peach cultivars",
+      "Establish windbreaks to reduce leaf abrasion",
+      "Avoid excess nitrogen"
+    ],
+    "class_name": "Peach___Bacterial_spot",
+    "crop": "Peach",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Peach Plant",
+    "name_ta": "ஆரோக்கியமான பீச் செடி",
+    "crop_ta": "பீச்",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "The peach leaf looks healthy with no shot-hole or bacterial lesions.",
+    "description_ta": "பீச் இலை நோய் அறிகுறிகள் இன்றி ஆரோக்கியமாக உள்ளது.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Maintain standard irrigation and pruning schedule"
+    ],
+    "organic_treatment": [
+      "Apply mulch ring around tree drip line"
+    ],
+    "prevention": [
+      "Annual dormant inspection",
+      "Balanced soil nutrition"
+    ],
+    "class_name": "Peach___healthy",
+    "crop": "Peach",
+    "is_healthy": true
+  },
+  {
+    "name": "Bell Pepper Bacterial Spot",
+    "name_ta": "குடைமிளகாய் பாக்டீரியா புள்ளி",
+    "crop_ta": "குடைமிளகாய்",
+    "pathogen_type": "Bacterial",
+    "severity": "High",
+    "weather_risk_group": "bacterial_warm_wet",
+    "description": "Bacterial spot causes water-soaked lesions that turn dark brown with yellow halos on bell pepper leaves and scabby blemishes on fruit.",
+    "description_ta": "குடைமிளகாய் இலைகளில் மஞ்சள் வளையத்துடன் கூடிய அடர் பழுப்பு நீர் தோய்ந்த புள்ளிகளை ஏற்படுத்தும் பாக்டீரியா நோய்.",
+    "symptoms": [
+      "Small water-soaked spots turning dark brown/black",
+      "Yellow halos around older lesions",
+      "Heavy leaf drop exposing fruit to sunscald",
+      "Raised warty scabs on pepper fruit"
+    ],
+    "causes": [
+      "Xanthomonas spp. bacteria",
+      "Warm wet weather (24–30°C)",
+      "Overhead irrigation splash",
+      "Infected seeds or transplants"
+    ],
+    "treatment": [
+      "Apply copper hydroxide mixed with mancozeb at early symptom onset (per label)",
+      "Remove heavily infected plants early",
+      "Switch immediately to drip irrigation"
+    ],
+    "organic_treatment": [
+      "Copper octanoate soap sprays before rain",
+      "Bacillus subtilis biological spray"
+    ],
+    "prevention": [
+      "Use certified pathogen-free seeds",
+      "Rotate away from peppers/tomatoes for 2–3 years",
+      "Sanitize stakes and hands after handling wet plants"
+    ],
+    "class_name": "Pepper,_bell___Bacterial_spot",
+    "crop": "Pepper bell",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Bell Pepper Plant",
+    "name_ta": "ஆரோக்கியமான குடைமிளகாய் செடி",
+    "crop_ta": "குடைமிளகாய்",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "The bell pepper leaf appears healthy and vigorous with no bacterial spot symptoms.",
+    "description_ta": "குடைமிளகாய் இலை ஆரோக்கியமாகவும் நோய் அறிகுறிகள் இன்றியும் உள்ளது.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Maintain consistent drip irrigation and calcium-balanced nutrition"
+    ],
+    "organic_treatment": [
+      "Apply vermicompost or neem cake to soil"
+    ],
+    "prevention": [
+      "Good plant spacing",
+      "Drip watering",
+      "Routine pest scouting"
+    ],
+    "class_name": "Pepper,_bell___healthy",
+    "crop": "Pepper bell",
+    "is_healthy": true
+  },
+  {
+    "name": "Potato Early Blight",
+    "name_ta": "உருளைக்கிழங்கு முன்கூட்டிய இலைக்கருகல்",
+    "crop_ta": "உருளைக்கிழங்கு",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Early blight (Alternaria solani) produces characteristic dark concentric 'bullseye' rings on older potato leaves, reducing tuber yield.",
+    "description_ta": "முதிர்ந்த உருளைக்கிழங்கு இலைகளில் வட்ட வளையங்கள் (bullseye) கொண்ட கருப்பு புண்களை உருவாக்கும் பூஞ்சை நோய்.",
+    "symptoms": [
+      "Dark brown lesions with concentric target rings",
+      "Yellowing around spots starting on older lower leaves",
+      "Premature foliage death",
+      "Sunken dark tuber lesions"
+    ],
+    "causes": [
+      "Fungus Alternaria solani",
+      "Warm temperatures (24–29°C) with alternating wet/dry cycles",
+      "Nitrogen-stressed plants",
+      "Previous season debris"
+    ],
+    "treatment": [
+      "Apply chlorothalonil, mancozeb, or azoxystrobin on a 7–10 day schedule during risk periods",
+      "Remove infected lower leaves"
+    ],
+    "organic_treatment": [
+      "Copper-based protectant sprays or Bacillus subtilis",
+      "Maintain adequate nitrogen and potassium vigor"
+    ],
+    "prevention": [
+      "3-year crop rotation outside nightshades",
+      "Use certified seed tubers",
+      "Avoid overhead evening watering"
+    ],
+    "class_name": "Potato___Early_blight",
+    "crop": "Potato",
+    "is_healthy": false
+  },
+  {
+    "name": "Potato Late Blight",
+    "name_ta": "உருளைக்கிழங்கு தாமத இலைக்கருகல்",
+    "crop_ta": "உருளைக்கிழங்கு",
+    "pathogen_type": "Oomycete",
+    "severity": "Critical",
+    "weather_risk_group": "fungal_cool_wet",
+    "description": "Late blight (Phytophthora infestans) is an aggressive water-mold disease capable of destroying an entire potato field within days during cool, wet weather.",
+    "description_ta": "குளிர்ந்த, ஈரமான வானிலையில் சில நாட்களிலேயே உருளைக்கிழங்கு பயிரை அழிக்கக்கூடிய மிகத் தீவிரமான இலைக்கருகல் நோய்.",
+    "symptoms": [
+      "Large irregular water-soaked dark green to black lesions",
+      "White fuzzy mold ring on leaf underside in humid mornings",
+      "Rapid collapse of stems and foul odor",
+      "Firm reddish-brown rot inside tubers"
+    ],
+    "causes": [
+      "Oomycete Phytophthora infestans",
+      "Cool, wet conditions (12–20°C, high humidity)",
+      "Windblown spores from nearby fields or cull piles"
+    ],
+    "treatment": [
+      "Act immediately: apply targeted late-blight fungicides (metalaxyl-m, cymoxanil, or mandipropamid rotated with mancozeb)",
+      "Remove and bag severely blighted plants immediately—do not compost"
+    ],
+    "organic_treatment": [
+      "Preventive copper hydroxide sprays before cool wet weather fronts",
+      "Destroy cull piles and volunteer potato plants"
+    ],
+    "prevention": [
+      "Plant certified blight-free seed tubers",
+      "Monitor weather risk alerts daily",
+      "Ensure wide row spacing and hilling over tubers"
+    ],
+    "class_name": "Potato___Late_blight",
+    "crop": "Potato",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Potato Plant",
+    "name_ta": "ஆரோக்கியமான உருளைக்கிழங்கு செடி",
+    "crop_ta": "உருளைக்கிழங்கு",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "Your potato foliage appears healthy with no early or late blight lesions.",
+    "description_ta": "உருளைக்கிழங்கு இலை நோய் அறிகுறிகள் இன்றி ஆரோக்கியமாக உள்ளது.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Continue standard hilling, drip irrigation, and monitoring"
+    ],
+    "organic_treatment": [
+      "Use balanced organic compost before planting"
+    ],
+    "prevention": [
+      "Certified seed tubers",
+      "Crop rotation",
+      "Avoid wet-leaf work"
+    ],
+    "class_name": "Potato___healthy",
+    "crop": "Potato",
+    "is_healthy": true
+  },
+  {
+    "name": "Healthy Raspberry Plant",
+    "name_ta": "ஆரோக்கியமான ராஸ்பெர்ரி செடி",
+    "crop_ta": "ராஸ்பெர்ரி",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "The raspberry leaf appears healthy and free of visible disease symptoms.",
+    "description_ta": "ராஸ்பெர்ரி இலை ஆரோக்கியமாகவும் நோய் அறிகுறிகள் இன்றியும் உள்ளது.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Continue regular watering and cane training"
+    ],
+    "organic_treatment": [
+      "Mulch around base to keep roots cool"
+    ],
+    "prevention": [
+      "Good trellis airflow",
+      "Remove spent floricanes after harvest"
+    ],
+    "class_name": "Raspberry___healthy",
+    "crop": "Raspberry",
+    "is_healthy": true
+  },
+  {
+    "name": "Healthy Soybean Plant",
+    "name_ta": "ஆரோக்கியமான சோயாபீன் செடி",
+    "crop_ta": "சோயாபீன்",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "The soybean leaf shows healthy green color with no foliar lesions detected.",
+    "description_ta": "சோயாபீன் இலை ஆரோக்கியமான பச்சை நிறத்துடன் உள்ளது.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Maintain standard irrigation and soil moisture during pod fill"
+    ],
+    "organic_treatment": [
+      "Inoculate seeds with Rhizobium in future plantings"
+    ],
+    "prevention": [
+      "Rotate with maize/cereals",
+      "Regular pest scouting"
+    ],
+    "class_name": "Soybean___healthy",
+    "crop": "Soybean",
+    "is_healthy": true
+  },
+  {
+    "name": "Squash Powdery Mildew",
+    "name_ta": "பூசணி சாம்பல் பூஞ்சை நோய்",
+    "crop_ta": "பூசணி",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "powdery_mildew",
+    "description": "Powdery mildew creates white talcum-like patches on squash leaves and petioles, accelerating leaf senescence and reducing fruit sweetness.",
+    "description_ta": "பூசணி இலைகளில் வெள்ளை சாம்பல் போன்ற தூள் படிந்து இலைகளைக் காயச் செய்யும் பூஞ்சை நோய்.",
+    "symptoms": [
+      "White powdery spots expanding across upper & lower leaves",
+      "Yellowing and brittle drying of older leaves",
+      "Reduced fruit size and sunburned squash"
+    ],
+    "causes": [
+      "Fungi Podosphaera xanthii / Golovinomyces cichoracearum",
+      "Warm days with high humidity",
+      "Shaded, crowded vines"
+    ],
+    "treatment": [
+      "Apply sulfur, chlorothalonil, or potassium bicarbonate sprays at first sign",
+      "Prune oldest heavily shaded leaves"
+    ],
+    "organic_treatment": [
+      "Potassium bicarbonate (baking soda mix) or neem oil spray in evening",
+      "Milk-water foliar spray (1:9 ratio) as preventive"
+    ],
+    "prevention": [
+      "Plant mildew-resistant squash varieties",
+      "Maximize spacing and morning sun exposure",
+      "Water at soil level only"
+    ],
+    "class_name": "Squash___Powdery_mildew",
+    "crop": "Squash",
+    "is_healthy": false
+  },
+  {
+    "name": "Strawberry Leaf Scorch",
+    "name_ta": "ஸ்ட்ராபெர்ரி இலைக் கருகல்",
+    "crop_ta": "ஸ்ட்ராபெர்ரி",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Leaf scorch causes numerous dark purple spots that coalesce, giving strawberry leaves a burned, curled appearance.",
+    "description_ta": "ஸ்ட்ராபெர்ரி இலைகளில் பல அடர் ஊதா புள்ளிகள் இணைந்து எரிந்தது போல கருகச் செய்யும் பூஞ்சை நோய்.",
+    "symptoms": [
+      "Irregular dark purple spots on upper leaf surfaces",
+      "Leaves curl upward and turn brown/scorched",
+      "Weakened plant crowns and lower yield"
+    ],
+    "causes": [
+      "Fungus Diplocarpon earlianum",
+      "Warm, humid weather with frequent rain splash",
+      "Overcrowded beds"
+    ],
+    "treatment": [
+      "Remove severely scorched older leaves",
+      "Apply captan or copper-based fungicides where labeled"
+    ],
+    "organic_treatment": [
+      "Neem oil or copper soap spray",
+      "Renovate strawberry beds post-harvest and clean debris"
+    ],
+    "prevention": [
+      "Use drip irrigation",
+      "Plant resistant varieties",
+      "Avoid excess spring nitrogen"
+    ],
+    "class_name": "Strawberry___Leaf_scorch",
+    "crop": "Strawberry",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Strawberry Plant",
+    "name_ta": "ஆரோக்கியமான ஸ்ட்ராபெர்ரி செடி",
+    "crop_ta": "ஸ்ட்ராபெர்ரி",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "The strawberry leaf looks vibrant and healthy with no scorch or spot lesions.",
+    "description_ta": "ஸ்ட்ராபெர்ரி இலை ஆரோக்கியமாகவும் நோய் அறிகுறிகள் இன்றியும் உள்ளது.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Continue steady soil moisture and clean straw mulching"
+    ],
+    "organic_treatment": [
+      "Straw mulch prevents soil-borne splash"
+    ],
+    "prevention": [
+      "Good spacing",
+      "Drip watering",
+      "Routine scouting"
+    ],
+    "class_name": "Strawberry___healthy",
+    "crop": "Strawberry",
+    "is_healthy": true
+  },
+  {
+    "name": "Tomato Bacterial Spot",
+    "name_ta": "தக்காளி பாக்டீரியா புள்ளி நோய்",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "Bacterial",
+    "severity": "High",
+    "weather_risk_group": "bacterial_warm_wet",
+    "description": "Bacterial spot produces small dark greasy lesions on tomato leaves and raised scabs on green fruit, spreading rapidly in warm rainy weather.",
+    "description_ta": "வெப்பமான மழைக்காலத்தில் வேகமாகப் பரவி தக்காளி இலைகளில் கருப்புப் புள்ளிகளையும் பழங்களில் சொறி போன்ற புண்களையும் உருவாக்கும் நோய்.",
+    "symptoms": [
+      "Small water-soaked dark spots on leaves",
+      "Yellow halos and tattered margins",
+      "Scabby brown raised spots on fruit",
+      "Premature defoliation"
+    ],
+    "causes": [
+      "Xanthomonas spp. bacteria",
+      "Warm, humid, rainy conditions (24–30°C)",
+      "Splashing irrigation water",
+      "Contaminated seeds or tools"
+    ],
+    "treatment": [
+      "Apply copper hydroxide + mancozeb sprays early and repeat before rains",
+      "Remove badly infected leaves/plants",
+      "Avoid working among wet foliage"
+    ],
+    "organic_treatment": [
+      "Fixed copper soap spray or Bacillus subtilis bio-fungicide",
+      "Neem cake soil amendment for overall vigor"
+    ],
+    "prevention": [
+      "Certified disease-free seeds",
+      "Mulch soil to block rain splash",
+      "Rotate crops for 3 years",
+      "Use drip irrigation"
+    ],
+    "class_name": "Tomato___Bacterial_spot",
+    "crop": "Tomato",
+    "is_healthy": false
+  },
+  {
+    "name": "Tomato Early Blight",
+    "name_ta": "தக்காளி முன்கூட்டிய இலைக்கருகல்",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Early blight (Alternaria solani) causes classic target-like concentric rings on lower tomato leaves and can progress up to stems and fruit shoulders.",
+    "description_ta": "கீழ் இலைகளில் வட்ட வளையங்கள் (target rings) கொண்ட பழுப்பு புண்கள் தோன்றி தக்காளி செடியின் மேல் நோக்கிப் பரவும் பூஞ்சை நோய்.",
+    "symptoms": [
+      "Dark brown lesions with concentric rings ('bullseye')",
+      "Yellowing surrounding spots starting on oldest leaves",
+      "Dark sunken stem-end spots on fruit"
+    ],
+    "causes": [
+      "Fungus Alternaria solani",
+      "Warm humid weather (24–29°C)",
+      "Morning dew and wet foliage",
+      "Soil splash onto lower leaves"
+    ],
+    "treatment": [
+      "Prune affected lower leaves up to 30 cm off ground",
+      "Apply chlorothalonil, mancozeb, or azoxystrobin every 7–10 days during wet spells"
+    ],
+    "organic_treatment": [
+      "Apply neem oil, copper octanoate, or Bacillus subtilis",
+      "Mulch heavily under plants to prevent spore splash"
+    ],
+    "prevention": [
+      "Stake and prune tomatoes for airflow",
+      "Rotate away from potato/tomato/eggplant",
+      "Water strictly at soil level"
+    ],
+    "class_name": "Tomato___Early_blight",
+    "crop": "Tomato",
+    "is_healthy": false
+  },
+  {
+    "name": "Tomato Late Blight",
+    "name_ta": "தக்காளி தாமத இலைக்கருகல்",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "Oomycete",
+    "severity": "Critical",
+    "weather_risk_group": "fungal_cool_wet",
+    "description": "Late blight (Phytophthora infestans) is an extremely destructive disease in cool, humid weather, causing rapid leaf collapse and firm brown fruit rot.",
+    "description_ta": "குளிர் மற்றும் ஈரமான வானிலையில் தக்காளி செடிகளை மிக வேகமாக அழிக்கும் அபாயகரமான இலைக்கருகல் நோய்.",
+    "symptoms": [
+      "Large greasy gray-green water-soaked blotches",
+      "White mold growth beneath leaves in high humidity",
+      "Dark brown firm lesions on stems and green fruit",
+      "Rapid plant collapse"
+    ],
+    "causes": [
+      "Oomycete Phytophthora infestans",
+      "Cool, overcast, wet weather (12–21°C)",
+      "High relative humidity (>85%)"
+    ],
+    "treatment": [
+      "Remove and bag infected plants immediately",
+      "Apply targeted late-blight fungicides (mandipropamid, cymoxanil, or chlorothalonil) protectively to remaining healthy plants"
+    ],
+    "organic_treatment": [
+      "Copper hydroxide applied preventively prior to prolonged cool rain",
+      "Ensure rapid foliage drying via aggressive pruning"
+    ],
+    "prevention": [
+      "Grow late-blight resistant tomato hybrids",
+      "Monitor weather risk dashboard daily",
+      "Avoid dense planting and overhead irrigation"
+    ],
+    "class_name": "Tomato___Late_blight",
+    "crop": "Tomato",
+    "is_healthy": false
+  },
+  {
+    "name": "Tomato Leaf Mold",
+    "name_ta": "தக்காளி இலை பூஞ்சை நோய்",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "powdery_mildew",
+    "description": "Leaf mold thrives in high-humidity greenhouses and polytunnels, causing pale yellow upper leaf spots and velvety olive-brown mold underneath.",
+    "description_ta": "அதிக ஈரப்பதம் உள்ள பசுமைக்குடில்களில் இலைகளின் மேல் மஞ்சள் புள்ளிகளும் கீழ் ஆலிவ்-பழுப்பு பூஞ்சையும் உருவாக்கும் நோய்.",
+    "symptoms": [
+      "Pale yellow blotches on upper leaf surfaces",
+      "Velvety olive-green to brown fungal fuzz underneath",
+      "Curling and premature leaf drying"
+    ],
+    "causes": [
+      "Fungus Passalora fulva",
+      "Very high humidity (>85%)",
+      "Poor greenhouse ventilation"
+    ],
+    "treatment": [
+      "Increase airflow and reduce humidity immediately",
+      "Remove infected lower leaves",
+      "Apply chlorothalonil or copper fungicides if needed"
+    ],
+    "organic_treatment": [
+      "Potassium bicarbonate or sulfur vapor/spray in protected cultivation",
+      "Improve vent fan circulation"
+    ],
+    "prevention": [
+      "Use resistant tomato varieties",
+      "Keep greenhouse RH below 80%",
+      "Water early in morning only"
+    ],
+    "class_name": "Tomato___Leaf_Mold",
+    "crop": "Tomato",
+    "is_healthy": false
+  },
+  {
+    "name": "Tomato Septoria Leaf Spot",
+    "name_ta": "தக்காளி செப்டோரியா இலைப்புள்ளி",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Septoria leaf spot produces hundreds of tiny circular gray-centered spots with dark borders on lower tomato leaves, causing severe defoliation.",
+    "description_ta": "கீழ் இலைகளில் சாம்பல் நிற மையமும் கருப்பு ஓரமும் கொண்ட சிறிய வட்டப் புள்ளிகள் தோன்றி இலைகளை உதிரச் செய்கின்றன.",
+    "symptoms": [
+      "Numerous small circular spots (2–3 mm) with gray/tan centers",
+      "Dark brown borders and tiny black speck in center",
+      "Rapid yellowing and drop of lower leaves"
+    ],
+    "causes": [
+      "Fungus Septoria lycopersici",
+      "Warm wet weather (20–25°C)",
+      "Rain splash from infected soil residue"
+    ],
+    "treatment": [
+      "Strip infected lower foliage",
+      "Apply chlorothalonil or mancozeb every 7–10 days during rainy stretches"
+    ],
+    "organic_treatment": [
+      "Copper soap fungicide",
+      "Thick organic mulch barrier to prevent soil splash"
+    ],
+    "prevention": [
+      "3-year crop rotation",
+      "Stake plants upright",
+      "Destroy crop debris after season"
+    ],
+    "class_name": "Tomato___Septoria_leaf_spot",
+    "crop": "Tomato",
+    "is_healthy": false
+  },
+  {
+    "name": "Two-Spotted Spider Mite",
+    "name_ta": "இரண்டு புள்ளி சிலந்திப் பேன் தாக்குதல்",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "Pest",
+    "severity": "Medium",
+    "weather_risk_group": "dry_heat_pest",
+    "description": "Two-spotted spider mites feed on tomato sap during hot, dry weather, creating yellow stippling, bronzed foliage, and fine silky webbing.",
+    "description_ta": "வெப்பமான வறண்ட வானிலையில் சாற்றை உறிஞ்சும் சிலந்திப் பேன்கள் இலைகளில் மஞ்சள் புள்ளிகளையும் மெல்லிய சிலந்தி வலைகளையும் உருவாக்குகின்றன.",
+    "symptoms": [
+      "Fine yellow or white stippling on leaf surface",
+      "Silky webbing on undersides and shoot tips",
+      "Leaves turn bronzed, dry, and brittle"
+    ],
+    "causes": [
+      "Tetranychus urticae mites",
+      "Hot, dry, dusty conditions",
+      "Broad-spectrum pesticide overuse wiping out predators"
+    ],
+    "treatment": [
+      "Spray underside of leaves with targeted miticide (abamectin or spiromesifen) if threshold exceeded",
+      "Wash dusty foliage with water jets"
+    ],
+    "organic_treatment": [
+      "Insecticidal soap or cold-pressed neem oil thoroughly coating leaf undersides every 5–7 days",
+      "Release predatory mites (Phytoseiulus persimilis)"
+    ],
+    "prevention": [
+      "Avoid water stress and dust buildup",
+      "Preserve beneficial predatory insects",
+      "Scout undersides weekly in hot dry weather"
+    ],
+    "class_name": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "crop": "Tomato",
+    "is_healthy": false
+  },
+  {
+    "name": "Tomato Target Spot",
+    "name_ta": "தக்காளி இலக்குப் புள்ளி நோய்",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "Fungal",
+    "severity": "Medium",
+    "weather_risk_group": "fungal_warm_humid",
+    "description": "Target spot (Corynespora cassiicola) creates brown necrotic lesions with light brown centers on tomato leaves and dark cracked spots on fruit.",
+    "description_ta": "இலைகளில் பழுப்பு வளைய புண்களையும் பழங்களில் கருப்பு வெடிப்புகளையும் உருவாக்கும் பூஞ்சை நோய்.",
+    "symptoms": [
+      "Small water-soaked spots turning brown with tan centers",
+      "Concentric target-like markings",
+      "Dark sunken spots on ripening fruit"
+    ],
+    "causes": [
+      "Fungus Corynespora cassiicola",
+      "High humidity and warm temperatures (20–30°C)",
+      "Extended leaf wetness"
+    ],
+    "treatment": [
+      "Apply azoxystrobin, chlorothalonil, or boscalid where labeled",
+      "Prune lower canopy for ventilation"
+    ],
+    "organic_treatment": [
+      "Copper hydroxide or Bacillus subtilis preventive sprays",
+      "Remove infected plant debris promptly"
+    ],
+    "prevention": [
+      "Avoid overcrowding",
+      "Switch to drip irrigation",
+      "Rotate away from susceptible crops"
+    ],
+    "class_name": "Tomato___Target_Spot",
+    "crop": "Tomato",
+    "is_healthy": false
+  },
+  {
+    "name": "Tomato Yellow Leaf Curl Virus",
+    "name_ta": "தக்காளி மஞ்சள் இலைச் சுருள் வைரஸ்",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "Viral",
+    "severity": "High",
+    "weather_risk_group": "dry_heat_pest",
+    "description": "TYLCV is a whitefly-transmitted virus causing severe upward curling, yellowing of leaf margins, stunted bushy growth, and heavy flower drop.",
+    "description_ta": "வெள்ளை ஈக்களால் பரவும் இந்த வைரஸ் இலைகளை மஞ்சளாக மாற்றி மேல்நோக்கி சுருளச் செய்து காய்ப்புத் திறனைக் கடுமையாகக் குறைக்கும்.",
+    "symptoms": [
+      "Severe upward curling and cupping of young leaves",
+      "Bright yellowing along leaf edges",
+      "Stunted plant height",
+      "Blossom drop and drastically reduced fruit set"
+    ],
+    "causes": [
+      "Begomovirus (TYLCV)",
+      "Transmitted by silverleaf whitefly (Bemisia tabaci)",
+      "Infected seedlings or nearby weed hosts"
+    ],
+    "treatment": [
+      "No chemical cure exists for viral infection",
+      "Rogue (remove and bag) infected plants immediately to halt spread",
+      "Control whitefly populations vigorously using yellow sticky traps and recommended insecticides"
+    ],
+    "organic_treatment": [
+      "Install 40-mesh insect-proof netting in nurseries",
+      "Spray neem oil (3%) or insecticidal soap to suppress whiteflies",
+      "Use reflective silver mulch"
+    ],
+    "prevention": [
+      "Plant TYLCV-resistant tomato varieties",
+      "Control weeds around field borders",
+      "Inspect transplants thoroughly before planting"
+    ],
+    "class_name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "crop": "Tomato",
+    "is_healthy": false
+  },
+  {
+    "name": "Tomato Mosaic Virus",
+    "name_ta": "தக்காளி மொசைக் வைரஸ்",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "Viral",
+    "severity": "High",
+    "weather_risk_group": "none",
+    "description": "ToMV is a highly contagious contact-spread virus causing mottled light- and dark-green mosaic patterns, fern-like leaf distortion, and uneven ripening.",
+    "description_ta": "தொடர்பு மூலம் எளிதில் பரவும் இந்த வைரஸ் இலைகளில் அடர் மற்றும் வெளிறிய பச்சை திட்டுகளை (மொசைக்) ஏற்படுத்தி மகசூலைக் குறைக்கும்.",
+    "symptoms": [
+      "Mottled light-green and dark-green leaf mosaic",
+      "Twisted or fern-like narrow leaflets",
+      "Stunted growth",
+      "Yellow blotches on ripening fruit"
+    ],
+    "causes": [
+      "Tomato mosaic virus (ToMV)",
+      "Mechanical transmission via hands, tools, and clothing",
+      "Contaminated seeds or soil debris"
+    ],
+    "treatment": [
+      "No chemical cure exists for infected plants",
+      "Carefully pull and destroy symptomatic plants without brushing healthy neighbors",
+      "Disinfect tools and wash hands with milk or soap solution"
+    ],
+    "organic_treatment": [
+      "Strict hygiene, tool sterilization, and removal of infected plants"
+    ],
+    "prevention": [
+      "Use certified virus-free resistant hybrids",
+      "Never handle tomato plants after touching tobacco",
+      "Sanitize trellising stakes between seasons"
+    ],
+    "class_name": "Tomato___Tomato_mosaic_virus",
+    "crop": "Tomato",
+    "is_healthy": false
+  },
+  {
+    "name": "Healthy Tomato Plant",
+    "name_ta": "ஆரோக்கியமான தக்காளி செடி",
+    "crop_ta": "தக்காளி",
+    "pathogen_type": "None",
+    "severity": "None",
+    "weather_risk_group": "none",
+    "description": "The tomato leaf is healthy with uniform green coloration and no blight, spot, mold, or virus symptoms.",
+    "description_ta": "தக்காளி இலை நோய் அறிகுறிகள் எதுவும் இன்றி சீரான பச்சை நிறத்துடன் ஆரோக்கியமாக உள்ளது.",
+    "symptoms": [],
+    "causes": [],
+    "treatment": [
+      "Maintain consistent drip watering, staking, and calcium-rich balanced fertilization"
+    ],
+    "organic_treatment": [
+      "Apply compost tea or vermicompost mulch"
+    ],
+    "prevention": [
+      "Prune bottom leaves for airflow",
+      "Scout weekly for whiteflies and mites",
+      "Monitor weather risk alerts"
+    ],
+    "class_name": "Tomato___healthy",
+    "crop": "Tomato",
+    "is_healthy": true
+  }
+]

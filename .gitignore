@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+
+# Build outputs
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+
+# Local data & uploads
+backend/data_store/*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Environment secrets
+.env
+.env.local
+.env.production
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+backend/.env
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large model file (download separately if needed)
+*.keras
+*.h5
